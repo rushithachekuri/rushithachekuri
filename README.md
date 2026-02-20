@@ -38,9 +38,3 @@ Along with tech, I enjoy **writing and painting**, which help me express creativ
 
 ### 🌱 Quote I Follow
 > *“You don’t need to be great to start — but you must start to become great.”*
-
----
-
-[![](https://visitcount.itsvg.in/api?id=rushithachekuri&icon=0&color=0)](https://visitcount.itsvg.in)
-
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
